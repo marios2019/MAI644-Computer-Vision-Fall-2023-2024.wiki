@@ -4,7 +4,7 @@ Welcome to the installation guide for Python (optional), Conda, and PyCharm. Thi
 
 ## Table of Contents
 
-1. [Python Installation](#python-installation)
+1. [Python Installation (Optional)](#python-installation)
    - [Windows](#windows)
    - [macOS](#macos)
    - [Linux](#linux)
