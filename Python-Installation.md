@@ -1,5 +1,3 @@
-# Python Installation
-
 Python is a versatile and widely-used programming language. Here's how to install Python on your system:
 
 ## Windows
