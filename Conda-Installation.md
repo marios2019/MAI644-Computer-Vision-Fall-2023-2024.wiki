@@ -1,4 +1,3 @@
-# Conda Installation
 Conda is a package manager and environment manager that can help you manage dependencies for your Python projects.
 
 ## Windows
