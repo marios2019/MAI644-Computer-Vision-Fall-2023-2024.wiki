@@ -4,10 +4,10 @@ Welcome to the installation guide for Python (optional), Conda, and PyCharm. Thi
 
 ## Table of Contents
 
-1. [Python Installation (Optional)](#python-installation)
-   - [Windows](#windows)
-   - [macOS](#macos)
-   - [Linux](#linux)
+1. [Python Installation (Optional)](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Python-Installation)
+   - [Windows](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Python-Installation#windows)
+   - [macOS](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Python-Installation#macos)
+   - [Linux](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Python-Installation#linux)
 2. [Conda Installation](#conda-installation)
    - [Windows](#windows-1)
    - [macOS](#macos-1)
