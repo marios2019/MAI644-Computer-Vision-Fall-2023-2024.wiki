@@ -20,4 +20,6 @@ Python is a versatile and widely-used programming language. Here's how to instal
    ```bash
    brew install python
    ```
+## Linux
+Python is often pre-installed on Linux distributions. You can check if Python is already installed by running python3 or python in the terminal. If not, you can use your distribution's package manager to install it.
 
