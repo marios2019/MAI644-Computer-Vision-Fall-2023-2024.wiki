@@ -12,10 +12,10 @@ Welcome to the installation guide for Python (optional), Conda, and PyCharm. Thi
    - [Windows](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Installation#windows)
    - [macOS](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Installation#macos)
    - [Linux](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Installation#linux)
-4. -[Conda Environment](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Environment)
-3. [PyCharm Installation](#pycharm-installation)
-   - [Windows](#windows-2)
-   - [macOS](#macos-2)
-   - [Linux](#linux-2)
+4. [Conda Environment](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Environment)
+3. [PyCharm Installation](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/PyCharm-Installation)
+   - [Windows](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/PyCharm-Installation#windows)
+   - [macOS](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/PyCharm-Installation#macos)
+   - [Linux](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/PyCharm-Installation#linux)
 
 That's it! You now have Python, Conda, and PyCharm installed on your system. You're ready to start working on your Computer Vision assignments.
