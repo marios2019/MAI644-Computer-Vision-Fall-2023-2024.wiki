@@ -2,7 +2,7 @@
 
 Welcome to the installation guide for Python (optional), Conda, and PyCharm. This guide will walk you through the process of setting up your development environment for the MAI644 Computer Vision course.
 
-## Table of Contents
+## Steps
 
 1. [Python Installation (Optional)](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Python-Installation)
    - [Windows](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Python-Installation#windows)
@@ -12,6 +12,7 @@ Welcome to the installation guide for Python (optional), Conda, and PyCharm. Thi
    - [Windows](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Installation#windows)
    - [macOS](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Installation#macos)
    - [Linux](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Installation#linux)
+4. -[Conda Environment](https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/wiki/Conda-Environment)
 3. [PyCharm Installation](#pycharm-installation)
    - [Windows](#windows-2)
    - [macOS](#macos-2)
